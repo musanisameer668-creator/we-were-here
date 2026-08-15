@@ -1,0 +1,6 @@
+{
+  "name": "WE WERE HERE",
+  "description": "A private cinematic digital memory universe and time capsule for six college friends across three years of memories (2024–2026).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
